@@ -1,0 +1,3 @@
+DBMS PostgreSQL Practicals
+10 scripts total — 2 selected from each unit.
+See README.md for mapping to the assignment sheet and execution instructions.
